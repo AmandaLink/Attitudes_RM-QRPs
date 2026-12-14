@@ -1142,10 +1142,11 @@ server <- function(input, output, session) {
       type = "scatter",
       mode = "markers+text",
       text = ~label,
+      customdata = ~n, 
       textposition = "top center",
       hovertemplate = paste(
         "<b>%{text}</b><br>",
-        "Respondents: %{marker.size}<extra></extra>"
+        "Respondents: %{customdata}<extra></extra>" 
       ),
       marker = list(
         size = ~n,
